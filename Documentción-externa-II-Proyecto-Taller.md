@@ -12,6 +12,7 @@ El objetivo del videojuego en este caso es permitir al usuario interactuar con e
 La estructura se muestra a continuación: 
 
 Figura 1: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%201.png)
+
 Figura 1.1: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%201.1.png)
 
 La figura 1 muestra el código de la pantalla principal, donde se cargan las imágenes del fondo de la pantalla, detalles estéticos de acuerdo con la temática de Star Wars, el logo del juego, la entrada para escribir el nombre del jugador, botones para acceder a las pantallas secundarias, elegir el nivel e iniciar el juego. Se utilizó el método de “load_image” para cargar las imágenes como labels y poder movilizarlas o ubicarlas en el canvas. Esto con un path previamente establecido para poder acceder a estas desde una misma carpeta. Esta interfaz se muestra en la figura 1.1.
@@ -22,7 +23,9 @@ Figura 2: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac
 La figura 2 muestra la segunda clase del código, el juego. En esta se encuentran los enemigos y el jugador dependiendo del nivel en el que esté. Siguiendo los conceptos de la POO solamente se hizo una clase que abarca todos los niveles. Como se puede ver se cargaron las imágenes que representan los enemigos y el jugador mediante el mismo método anterior, los labels globales del nombre, vida y tiempo. Se muestra la interfaz gráfica de los niveles en la Figura 2.1 (primer nivel), Figura 2.2 (segundo nivel) y Figura 2.3 (tercer nivel). 
 
 Figura 2.1: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%202.1.png)
+
 Figura 2.2: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%202.2.png)
+
 Figura 2.3: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%202.3.png)
 
 Como se observa, conforme avanza e nivel la dificultad aumenta ya que hay más enemigos que esquivar y la rapidez del movimiento aleatorio de estos aumenta. 
@@ -40,17 +43,21 @@ Figura 5: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac
 
 Se hizo una función para cada movimiento: derecha, izquierda, arriba y abajo. En cada una de ellas se cargó una imagen distinta ya que se quería que por ejemplo, al mover la nave de derecha a izquierda se notara que iba en esa dirección. Por lo tanto se editaron las imágenes y se cargaron por separado para darle esa sensación al jugador. Se hizo mediante el .bind que permite mover y relacionar un objeto con el teclado. 
                            
-                    ![](Figura 6.png)                                                        ![](Figura 7.png)
+Figura 6: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%206.png)
+
+Figura 7: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%207.png)
 
 Las figuras 6 y 7  muestran secciones importantes de la clase del Enemigo, en la primera figura se muestra la función que obtiene  la posición de los enemigos para que se pueda hacer la colisión entre estos y el jugador, así cuando haya una colisión se reste una vida como se explicó previamente. La segunda figura muestra cómo se hizo para que los enemigos se muevan aleatoriamente dentro del canvas, mediante el randomrandint, que se usan un rango de números enteros para que se ejecute continuamente y así se determine la posición del enemigo dentro del canvas. Asimismo, se hizo 	que cada vez que el enemigo colisione con el jugador se inicie un sonido y le de al jugador una mejor experiencia con el juego de acuerdo con la temática elegida. 
 Adicionalmente se hicieron otras clases para que el juego pudiera funcionar correctamente, dentro de estas están la del tiempo que aumenta en segundos y cuando llega a 60 segundos se guarda el puntaje del jugador en un documento Txt. Esto se muestra en la figura 8 que divide la lista de puntajes para mostrarla en la pantalla de mejores puntajes, la interfaz gráfica de dicha parte del código se muestra en la figura 8.1 se muestra en: 
 
-Figura 8: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%208.png)        
+Figura 8: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%208.png)   
+     
 Figura 8.1: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%208.1.png)  
 
 Por último están las clases de Ganador, Perdedor y Best Score, las cuales son pantallas secundarias “TopLevel” que se abren si el jugador gana la partida pierde como se muestra en la Figura 9 (pantalla del ganador) y Figura 10 (pantalla del perdedor). Dependiendo de esto se abre la pantalla de mejores puntajes que muestra los 7 mejores puntajes ordenados de mayor a menor.
 
 Figura 9: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%209.png)
+
 Figura 10: ![](https://github.com/AllanChen03/Proyecto2/blob/4c5e3ca92bb60013d5ac611d3ec181f1616287d8/Figura%2010.png)
 
 Conclusión
