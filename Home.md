@@ -1,0 +1,8 @@
+Como parte del desarrollo del curso se creó un juego en Python con la biblioteca de Tkinter para la interfaz gráfica, este se basó en una temática espacial inspirada en las famosas películas de Star Wars. El presente documento tiene como objetivo explicar el proceso del proyecto, las partes más importantes del código, resultados y recomendaciones. 
+El juego cuenta con tres niveles los cuales aumentan de dificultad conforme el jugador avanza en la partida. siendo el primero el más fácil y el tercero el más difícil. Este proyecto está basado en los conceptos de Programación Orientada a Objetos, o mejor conocida como POO por sus siglas en inglés, la cual es un diseño que da soluciones  basadas en la vida real; ya que se crean objetos con características y funciones específicas.
+A diferencia de la programación lineal, todo se puede conectar jerárquicamente. Es más eficiente porque se puede reutilizar código y solamente definir nuevos métodos o anular algunos métodos existentes. Con base en este concepto de herencia, los objetos con características similares se pueden agrupar para su uso en diferentes partes del programa. 
+El objetivo del videojuego en este caso es permitir al usuario interactuar con el programa a través de varios comandos o movimientos del teclado y que a la vez sea entretenido y retador para el jugador. La estructura del código fue basada en la POO por lo que en las secciones más importantes del código se muestra la división de las clases, métodos y funciones implementadas para que en la interfaz gráfica el usuario pueda interactuar de forma adecuada. 
+La estructura se muestra a continuación: 
+
+
+
